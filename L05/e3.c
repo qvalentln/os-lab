@@ -4,7 +4,7 @@
 #include <errno.h> // errno
 #include <signal.h> // signal
 
-#define CH_NUM 30
+#define CH_NUM 300
 
 
 void handler(int sig) {
