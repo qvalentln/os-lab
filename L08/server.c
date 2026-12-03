@@ -99,6 +99,3 @@ int main(void) {
     close(server_fd);
     return 0;
 }
-```[cite: 9, 10]
-
-Am curățat și micile erori de formatare / OCR apărute la exportul din PDF (cum ar fi `ssize_t n = recv(...)` pus greșit înainte de `if (n < 0)`, `buffer[n] = '\0';`, acoladele și resetarea `cli_len = sizeof(cli_addr);` în bucla `accept`)[cite: 9, 10].
